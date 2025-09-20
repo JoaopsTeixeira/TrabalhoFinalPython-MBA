@@ -1,0 +1,55 @@
+Var_Id;Característica;Descrição;Tipo
+1;ID_CLIENTE;Número sequencial para o requerente (a ser usado como chave);cat
+2;TIPO_FUNCIONARIO;Não informado;cat
+3;DIA_PAGAMENTO;Dia do mês para o pagamento da fatura, escolhido pelo requerente;cat
+4;TIPO_ENVIO_APLICACAO;Indica se a aplicação foi submetida via internet ou pessoalmente/enviada pelo correio;cat
+5;QUANT_CARTOES_ADICIONAIS;Quantidade de cartões adicionais solicitados no mesmo formulário de aplicação;num
+6;TIPO_ENDERECO_POSTAL;Indica se o endereço para envio é o endereço residencial ou outro. Codificação não informada.;cat
+7;SEXO;Sexo;cat
+8;ESTADO_CIVIL;Codificação não informada;cat
+9;QUANT_DEPENDENTES;;num
+10;NIVEL_EDUCACIONAL;Nível educacional em ordem gradual não informado;cat
+11;ESTADO_NASCIMENTO;;cat
+12;CIDADE_NASCIMENTO;;cat
+13;NACIONALIDADE;País de nascimento. Codificação não informada, mas é provável que o Brasil seja igual a 1.;cat
+14;ESTADO_RESIDENCIAL;Estado de residência;cat
+15;CIDADE_RESIDENCIAL;Cidade de residência;cat
+16;BAIRRO_RESIDENCIAL;Bairro de residência;cat
+17;FLAG_TELEFONE_RESIDENCIAL;Indica se o requerente possui um telefone residencial;cat
+18;CODIGO_AREA_TELEFONE_RESIDENCIAL;Pseudo-código de três dígitos;cat
+19;TIPO_RESIDENCIA;Codificação não informada. Em geral, existem tipos como: própria, hipotecada, alugada, dos pais, familiar, etc.;cat
+20;MESES_RESIDENCIA;Tempo na residência atual em meses;num
+21;FLAG_TELEFONE_MOVEL;Indica se o requerente possui um telefone móvel;cat
+22;FLAG_EMAIL;Indica se o requerente possui um endereço de e-mail;cat
+23;RENDA_PESSOAL_MENSAL;Renda mensal regular pessoal do requerente em moeda brasileira (R$);num
+24;OUTRAS_RENDAS;Outras rendas mensais médias do requerente em moeda brasileira (R$);num
+25;FLAG_VISA;Indicador se o requerente é titular de um cartão de crédito VISA;cat
+26;FLAG_MASTERCARD;Indicador se o requerente é titular de um cartão de crédito MASTERCARD;cat
+27;FLAG_DINERS;Indicador se o requerente é titular de um cartão de crédito DINERS;cat
+28;FLAG_AMERICAN_EXPRESS;Indicador se o requerente é titular de um cartão de crédito AMERICAN EXPRESS;cat
+29;FLAG_OUTROS_CARTOES;Apesar de ser rotulado como "FLAG", esse campo apresenta três valores não explicados;cat
+30;QUANT_CONTAS_BANCARIAS;;num
+31;QUANT_CONTAS_BANCARIAS_ESPECIAIS;;num
+32;VALOR_PATRIMONIO_PESSOAL;Valor total dos bens pessoais, como casas, carros, etc., em moeda brasileira (R$);num
+33;QUANT_CARROS;Quantidade de carros que o requerente possui;num
+34;EMPRESA;Se o requerente forneceu o nome da empresa onde ele/ela trabalha formalmente;cat
+35;ESTADO_PROFISSIONAL;Estado onde o requerente trabalha;cat
+36;CIDADE_PROFISSIONAL;Cidade onde o requerente trabalha;cat
+37;BAIRRO_PROFISSIONAL;Bairro onde o requerente trabalha;cat
+38;FLAG_TELEFONE_PROFISSIONAL;Indica se o número de telefone profissional foi fornecido;cat
+39;CODIGO_AREA_TELEFONE_PROFISSIONAL;Pseudo-código de três dígitos;cat
+40;MESES_NO_TRABALHO;Tempo no emprego atual em meses;num
+41;CODIGO_PROFISSAO;Código profissional do requerente. Codificação não informada;cat
+42;TIPO_OCUPACAO;Codificação não informada;cat
+43;CODIGO_PROFISSAO_CONJUGE;Código profissional do cônjuge. Codificação não informada;cat
+44;NIVEL_EDUCACIONAL_CONJUGE;Nível educacional do cônjuge em ordem gradual não informado;cat
+45;FLAG_DOCUMENTO_RESIDENCIAL;Indicador de confirmação documental do endereço residencial;cat
+46;FLAG_RG;Indicador de confirmação documental do número do cartão de cidadão;cat
+47;FLAG_CPF;Indicador de confirmação documental do status de contribuinte;cat
+48;FLAG_COMPROVANTE_RENDA;Indicador de confirmação documental da renda;cat
+49;PRODUTO;Tipo de produto de crédito aplicado. Codificação não informada;cat
+50;FLAG_REGISTRO_ACSP;Indicador se o requerente possui alguma inadimplência de crédito anterior;cat
+51;IDADE;Idade do requerente no momento da inscrição;num
+52;CEP_RESIDENCIAL_3;Três dígitos mais significativos do CEP residencial atual;cat
+53;CEP_PROFISSIONAL_3;Três dígitos mais significativos do CEP do emprego atual;cat
+54;ROTULO_ALVO_MAU;Variável Alvo: BAD=1, BOM=0;cat
